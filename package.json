@@ -1,0 +1,36 @@
+{
+  "name": "@neko-legends/spellbook",
+  "version": "1.0.0",
+  "description": "An illustrated 3D spellbook with reversible page curls for Three.js",
+  "license": "MIT",
+  "repository": "github:neko-legends/spellbook",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && tsc -p demo && vite build --base=./ --outDir site",
+    "prepack": "tsc",
+    "preview": "vite preview --outDir site",
+    "test": "tsc && node --test test/*.test.mjs",
+    "test:browser": "node test/browser.mjs"
+  },
+  "peerDependencies": {
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@types/three": "0.185.4",
+    "playwright-core": "1.65.2",
+    "three": "0.185.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.2"
+  }
+}
